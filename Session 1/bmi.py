@@ -36,36 +36,3 @@ with st.sidebar:
     st.header("BMI ranges")
     st.table({"Category": ["Underweight", "Normal", "Overweight", "Obese"],
               "BMI": ["< 18.5", "18.5 – 24.9", "25 – 29.9", "30+"]})
-    with st.sidebar:
-    st.header("BMI ranges")
-    st.table({"Category": ["Underweight", "Normal", "Overweight", "Obese"],
-              "BMI": ["< 18.5", "18.5 – 24.9", "25 – 29.9", "30+"]})
-```
-
-</details>
-
----
-
-## 🔴 Errors you might see
-
-| You see | It means | Fix |
-|---|---|---|
-| `streamlit` is not recognized | The venv isn't active | Look for `(.venv)`, or run `python -m streamlit run bmi.py` |
-| `TypeError: can only concatenate str` | Text + number | Use an f-string: `f"BMI {bmi}"` |
-| `NameError: … is not defined` | A typo, or used before it was created | Check spelling and indentation |
-| `StreamlitDuplicateElementId` | Two widgets with the same label | Change a label, or add `key="something"` |
-
----
-
-## 📤 Push your session
-
-Stop the app (`Ctrl+C`). These commands work from any folder inside your repo:
-
-```powershell
-# Add, save and upload your session code
-git add -A
-git commit -m "Session 1: BMI calculator"
-git push
-```
-
-**Practice ⭐ (optional, bonus points):** exercises S1–S3 in [03-PRACTICE.md](../03-PRACTICE.md), after this session if you have time, or after the Buildathon. They go in `practice/`, not in your session folder.
